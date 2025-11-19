@@ -1,0 +1,58 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.profile{
+    align-items: center;
+    display: flex;
+    background: linear-gradient(rgb(213, 133, 165),rgb(71, 120, 172));
+    height: 400px;
+    width: 300px;
+    flex-direction: column;
+    border-radius: 10px;
+    box-shadow: 0 15px 25px;
+    color: aliceblue;
+    border-radius: 10%;
+    margin-left: 3%;
+    object-position: bottom center;
+
+}
+.profile-pic{
+    height: 100px;
+    width:100px;
+    
+    align-items: center;
+    object-fit: cover;
+    background-color: black;
+    border-radius: 100%;
+     border: rgba(80, 10, 22, 0.099); 
+    gap :50px;
+    margin-top: 10%;
+
+}
+abbr{
+    text-decoration: none;
+    cursor: help;
+}
+.socials{
+    justify-content: space-evenly;
+    gap:15px;
+    margin-top: 5%;
+    transition: 0.3s;
+
+}
+.socials:hover{
+    transform: scale(2.08);
+    background: grey;
+
+}
+
+
